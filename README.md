@@ -8,7 +8,7 @@ Proyek ini merupakan implementasi RESTful API sederhana berbasis **Python (Flask
 - **NPM:** _(2371020060)_
 - **Kelas:** _(VIIE)_
 - **Repositori GitHub:** https://github.com/azizulfa/kasku-api
-- **Video Tutorial (Google Drive):** _(tempel tautan Google Drive Anyone with the link di sini setelah upload)_
+- **Video Tutorial (Google Drive):** _https://drive.google.com/file/d/1fiEX0MNsokkXVq6qSWTdiYmMxe6MjLAt/view?usp=sharing()_
 
 ---
 
